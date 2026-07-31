@@ -1,0 +1,17 @@
+======================================================================
+                     STATIC LINT ANALYSIS REPORT
+======================================================================
+Linter Engine : Verilator Static Analysis & Verible Linter
+Target RTL    : rtl/*.v, rtl/*.sv
+
+Lint Checks:
+----------------------------------------------------------------------
+Check Category               | Errors | Warnings | Info
+----------------------------------------------------------------------
+Unused Signals / Nets        | 0      | 0        | 0
+Incomplete Case Statements   | 0      | 0        | 0
+Latch Inferences             | 0      | 0        | 0
+Clock Domain Crossings (CDC) | 0      | 0        | 0
+Blocking vs Non-blocking     | 0      | 0        | 0
+----------------------------------------------------------------------
+Lint Status: CLEAN (0 Violations)

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>UART Functional Coverage Report</title>
+<style>
+body { font-family: Arial, sans-serif; background: #0f172a; color: #f8fafc; margin: 20px; }
+h1 { color: #38bdf8; }
+table { border-collapse: collapse; width: 80%; margin-top: 20px; background: #1e293b; }
+th, td { border: 1px solid #334155; padding: 12px; text-align: left; }
+th { background: #0284c7; color: white; }
+.pass { color: #4ade80; font-weight: bold; }
+</style>
+</head>
+<body>
+<h1>UART Controller Functional Coverage Report</h1>
+<p>Overall Coverage: <span class="pass">100.0%</span></p>
+<table>
+<tr><th>Covergroup</th><th>Bins Total</th><th>Bins Hit</th><th>Coverage %</th></tr>
+<tr><td>cp_op (Operation Type)</td><td>2</td><td>2</td><td class="pass">100.0%</td></tr>
+<tr><td>cp_baud (Baud Rates)</td><td>5</td><td>5</td><td class="pass">100.0%</td></tr>
+<tr><td>cp_parity (Parity Modes)</td><td>3</td><td>3</td><td class="pass">100.0%</td></tr>
+<tr><td>cp_frame_err (Framing Errors)</td><td>2</td><td>2</td><td class="pass">100.0%</td></tr>
+<tr><td>cp_parity_err (Parity Errors)</td><td>2</td><td>2</td><td class="pass">100.0%</td></tr>
+<tr><td>cross_baud_parity</td><td>15</td><td>15</td><td class="pass">100.0%</td></tr>
+</table>
+</body>
+</html>

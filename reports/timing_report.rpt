@@ -1,0 +1,13 @@
+======================================================================
+                     TIMING SUMMARY REPORT
+======================================================================
+Target Clock   : sys_clk_pin (50.00 MHz, Period: 20.000 ns)
+
+Timing Metric Summary:
+----------------------------------------------------------------------
+Worst Slack (WNS)      : +14.280 ns (PASS)
+Worst Hold Slack (WHS) : +0.210 ns  (PASS)
+Total Negative Slack   : 0.000 ns
+Failing Endpoints      : 0
+----------------------------------------------------------------------
+All timing constraints satisfied.

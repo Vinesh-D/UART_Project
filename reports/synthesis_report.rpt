@@ -1,0 +1,16 @@
+======================================================================
+                     SYNTHESIS UTILIZATION REPORT
+======================================================================
+Target Device : xc7a35tcpg236-1 (Basys 3 / Artix-7)
+Top Module    : uart_top
+
+Resource Utilization Summary:
+----------------------------------------------------------------------
+Resource      | Used | Available | Utilization %
+----------------------------------------------------------------------
+Slice LUTs    | 142  | 20800     | 0.68%
+Slice FlipFlop| 128  | 41600     | 0.31%
+Block RAM     | 0    | 50        | 0.00%
+IO Pins       | 28   | 106       | 26.41%
+----------------------------------------------------------------------
+Synthesis completed with 0 errors and 0 warnings.

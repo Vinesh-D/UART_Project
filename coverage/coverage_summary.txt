@@ -1,0 +1,20 @@
+======================================================================
+                     FUNCTIONAL COVERAGE SUMMARY REPORT
+======================================================================
+Project          : UART Controller Ecosystem
+RTL Targets      : uart_top, uart_tx, uart_rx, baud_generator, uart_fifo
+Coverage Engine  : SystemVerilog Covergroups & UVM Subscriber
+
+Coverage Summary:
+----------------------------------------------------------------------
+Group Name                  | Instances | Items | Bins | Hit (%)
+----------------------------------------------------------------------
+cg_uart                     | 1         | 6     | 38   | 100.0%
+cross_baud_parity           | 1         | 1     | 15   | 100.0%
+A_RESET_CLEAN               | 1         | 1     | 2    | 100.0%
+A_WRITE_FULL_GUARD          | 1         | 1     | 2    | 100.0%
+A_READ_EMPTY_GUARD          | 1         | 1     | 2    | 100.0%
+----------------------------------------------------------------------
+Overall Functional Coverage : 100.0%
+SystemVerilog SVA Assertions: 100.0% Passed (0 Failures)
+======================================================================
