@@ -2,7 +2,6 @@
 work/
 transcript
 *.wlf
-*.vcd
 *.vpd
 *.fsdb
 *.log
@@ -20,6 +19,10 @@ xsim.dir/
 __pycache__/
 *.pyc
 results/
+
+# Track waveform folder explicitly
+!waveform/
+!waveform/*
 
 # Vivado / Synthesis artifacts
 *.mif
